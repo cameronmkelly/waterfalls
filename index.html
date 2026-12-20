@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>A year of waterfalls</title>
+<script>
+// Every printed card's QR code lands here as ?t=<card id> and is sent on to that card.
+// Change SITE when the website moves. Every printed card keeps working.
+var SITE = "https://claude.ai/artifact/KxS3ujwukkMqMf5VN1wyMF";
+var trip = (new URLSearchParams(location.search).get("t") || "").replace(/[^a-z0-9]/g, "");
+if (SITE) location.replace(SITE + (trip ? "#" + trip : ""));
+</script>
+<style>body{font:17px/1.5 system-ui,sans-serif;margin:3rem 1.5rem;color:#18282a;background:#edf2ef}a{color:#0f6f8c}</style>
+</head>
+<body>
+<h1>A year of waterfalls</h1>
+<p><a id="go" href="https://claude.ai/artifact/KxS3ujwukkMqMf5VN1wyMF">Open the cards</a></p>
+<script>if (SITE) document.getElementById("go").href = SITE + (trip ? "#" + trip : "");</script>
+</body>
+</html>
